@@ -288,5 +288,4 @@ dotnet build -c Release
 ## Лицензия
 
 MIT License
-#   A d v e r t i s m e n t  
- 
+#
