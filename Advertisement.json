@@ -1,0 +1,54 @@
+{
+  // Если true — CENTER-сообщения рендерятся как HTML (поддерживает теги <b>, <i>, <font color=...> и т.п.)
+  "PrintToCenterHtml": false,
+
+  // Сколько секунд держать HTML CENTER на экране игрока (актуально только при PrintToCenterHtml: true)
+  "HtmlCenterDuration": 5,
+
+  // null — показывать всем | false — только живым | true — только мёртвым
+  "ShowHtmlWhenDead": null,
+
+  // Приветственное сообщение при подключении. Удалите секцию, если не нужна.
+  "WelcomeMessage": {
+    "MessageType": 0,
+    // 0 - CHAT | 1 - CENTER | 2 - CENTER HTML
+    "Message": "{LIGHTGREEN}Добро пожаловать, {GREEN}{PLAYERNAME}{DEFAULT}!",
+    "DisplayDelay": 3
+    // Задержка в секундах перед показом приветствия (чтобы игрок успел загрузиться)
+  },
+
+  // Блоки рекламы. Каждый блок — независимый таймер.
+  // Сообщения внутри блока чередуются по одному при каждом тике таймера.
+  "Ads": [
+    {
+      "Interval": 40,
+      // Секунды между показами
+      "Messages": [
+        {
+          "Chat": "{LIGHTBLUE}[TTS-ADS] {LIGHTRED}► {DEFAULT}Сайт проекта: {OLIVE}TTSSERV.BY"
+        },
+        {
+          "Chat": "{LIGHTBLUE}[TTS-ADS] {LIGHTRED}► {DEFAULT}Купить привилегию: {OLIVE}TTSSERV.BY"
+        },
+        {
+          "Chat": "{LIGHTBLUE}[TTS-ADS] {LIGHTRED}► {DEFAULT}Добавь сервер в Избранное: {OLIVE}93.85.228.60:26666{DEFAULT}. Спасибо {LIGHTRED}❤"
+        },
+        {
+          // Можно совмещать Chat и Center в одном сообщении
+          "Chat":   "{LIGHTBLUE}[TTS-ADS] {LIGHTRED}► {DEFAULT}Текущая карта: {OLIVE}{MAP}",
+          "Center": "Карта: {MAP} | Игроков: {PLAYERS}/{MAXPLAYERS}"
+        }
+      ]
+    }
+  ],
+
+  // Красивые названия карт вместо технических.
+  // Используется в теге {MAP}.
+  "MapsName": {
+    "de_mirage": "Mirage",
+    "de_dust2": "Dust II",
+    "de_inferno": "Inferno",
+    "de_nuke": "Nuke",
+    "de_ancient": "Ancient"
+  }
+}
